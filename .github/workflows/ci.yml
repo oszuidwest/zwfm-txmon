@@ -31,13 +31,10 @@ jobs:
   frontend:
     name: Frontend
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
 
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.head_ref }}
           persist-credentials: false
 
       - uses: oven-sh/setup-bun@v2
